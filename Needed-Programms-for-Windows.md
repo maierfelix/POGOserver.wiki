@@ -4,10 +4,12 @@ Files needed
 
 ### Node.js
 [Node.js 32Bit](https://nodejs.org/dist/v6.4.0/node-v6.4.0-x86.msi)
+
 [Node.js 64Bit](https://nodejs.org/dist/v6.4.0/node-v6.4.0-x64.msi)
 
 ### Git
 [GIT 32Bit](https://github.com/git-for-windows/git/releases/download/v2.9.3.windows.2/Git-2.9.3.2-32-bit.exe)
+
 [GIT 64Bit](https://github.com/git-for-windows/git/releases/download/v2.9.3.windows.2/Git-2.9.3.2-64-bit.exe)
 
 ### XAMPP
