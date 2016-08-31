@@ -1,4 +1,3 @@
-# Prerequisites
 * Node 6.4 or higher
   * [Download for Windows](https://nodejs.org/dist/v6.4.0/node-v6.4.0-x64.msi)
   * [Download for OS X](https://nodejs.org/dist/v6.4.0/node-v6.4.0.pkg)
