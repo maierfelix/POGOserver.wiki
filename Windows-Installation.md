@@ -65,6 +65,8 @@ Extract the downloaded zip with your preferred extractor (Default Windows extrac
 
 Copy and rename the `cfg.js.example` to `cfg.js` and place it in the same folder.
 
+Best way to modify the `cfg.js` is by using notepad++ https://notepad-plus-plus.org/
+
 Modify the following section:
 
 ````js  
