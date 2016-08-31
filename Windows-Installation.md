@@ -5,7 +5,7 @@ Just make certain the below is all selected for install (default it is)
 ![](http://i.imgur.com/nOCfDPx.png)
 
 Further you need MySQL you can host this on the same machine or on a different machine. Download MySQL Installerfrom the official site: http://dev.mysql.com/downloads/windows/installer/5.7.html
-![]http://i.imgur.com/d2b8cAY.png)
+![](http://i.imgur.com/d2b8cAY.png)
 
 Download the web installer and run it. Accept the terms and click Next. 
 
