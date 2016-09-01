@@ -17,6 +17,8 @@ Once this is finished execute `apt-get install -y nodejs git`
 
 And as last install MySQL with `apt-get install -y mysql-server mysql-client` fill in a root password once it asks for it and say yes or no to the dbconfig-common it has no impact for the future.
 
+Install apache2 and phpmyadmin for easy access to the database and the api branch. For this execute `apt-get install apache2 phpmyadmin -y`.
+
 After MySQL is installed execute `mysql -u root -p -e "create database pogosql";` to create the pogosql database needed for POGOserver enter the MySQL password once it asks for it.
 
 Now start cloning protobuf with the command `git clone --recursive https://github.com/google/protobuf.git`
