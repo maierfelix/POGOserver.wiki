@@ -6,4 +6,6 @@ Linux : run `terminal` insert command `ifconfig`
 
 3.Your Mobile will need to connect to WIFI that same network with your desktop/laptop that run server.
 
-4.Run the server and game to enjoy =D
+4.Edit `cfg.js`'s `LOCAL_IP` to `LANIP` from `step 1`
+
+5.Run the server and game to enjoy =D
