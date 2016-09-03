@@ -13,5 +13,5 @@ credits: icdance
 **Q:** How can I spawn pokemon?  
 **A:** Currently the only way to spawn them is to use `/spawn [playername] [pokemon] [amount]` random encounters is not enabled yet.
 
-**Q:** How can I add pokestops and gyms?
+**Q:** How can I add pokestops and gyms?  
 **A:** Currently this has a seperate branch called `api` download those files and place it in the root of your webserver.
