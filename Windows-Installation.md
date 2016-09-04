@@ -21,7 +21,7 @@ You're now done setting up your MySQL database and your API webserver.
 This is GitHub, not Language Arts don't complain.
 ### Protobuf
 
-Please used this guide to compile a [Protobuf](https://github.com/maierfelix/POGOserver/wiki/Protobuf) 
+Please used this guide to compile a [Protobuf](https://github.com/maierfelix/POGOserver/wiki/Windows-Protobuf-How-To) 
 
 Once completed using the guide copy the protobuf/install directory and paste it into POGOserver directory and rename install to protobuf. This way the new install-windows.bat will work without need editing.
 
