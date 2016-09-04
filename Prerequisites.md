@@ -5,6 +5,8 @@
   * [Download Source Code](https://nodejs.org/dist/v6.4.0/node-v6.4.0.tar.gz)
 * Protobuf 3.0
   * [Download the source code](https://github.com/google/protobuf/releases/download/v3.0.0/protobuf-cpp-3.0.0.zip) and compile by following [these instructions](https://github.com/google/protobuf/blob/master/src/README.md) for your OS
+  * [Windows protobuf How-To](https://github.com/maierfelix/POGOserver/wiki/Windows-Protobuf-How-To)
+
 * Git
   * [Download for Windows](https://git-scm.com/download/win)
   * [Download for OS X](https://git-scm.com/download/mac)
