@@ -62,6 +62,3 @@ After this completed you will need to type `nmake` and then `nmake check` (do no
 Your protobuf will be available on C:\Users\[USERS]\Downloads\protobuf\install\
 
 This will complete your protobuf How-To
-
-
-P.S. Still unable to make a perfect protobuf, so far there are still 1 error happen when you run POGOserver. Anyone that know what is missing please do help. I suspect protobuf might need to be compile using x86 instead of x64...so stay tuned.
