@@ -5,7 +5,7 @@ first go to [API Console](https://console.developers.google.com)
 
 
 And look into the Seccond colum and select google maps JavaScript 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjT1L7S34vPAhWLOxQKHd93DMAQjRwIBA&url=https%3A%2F%2Fdocs.typo3.org%2Ftypo3cms%2Fextensions%2Fmaps2%2FAdministratorManual%2FGoogleApiKeys%2FIndex.html&psig=AFQjCNErv3ZQ5PsPzSWrosVcVS1SQElsZA&ust=1473835612747874)
+![](http://appworks.nl/wp-content/uploads/2016/03/google-api-console.jpg)
 
 than go to Dashboard Tab and prest on google maps JavaScript API Enable.
 ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&cad=rja&uact=8&ved=0ahUKEwjnttyC4IvPAhWFbhQKHSXlBvgQjRwIBw&url=http%3A%2F%2Fwww.alphasoftware.com%2Fdocumentation%2Fpages%2FGuides%2FWeb%2520Components%2FUX%2520Components%2FUX%2520Controls%2FData%2520Controls%2FMap%2FGetting%2520a%2520Google%2520Maps%2520Javascript%2520API%2520Key.xml&psig=AFQjCNExfuCTWukfzEIfMDmCqvU_oe5Ung&ust=1473835707677180)
