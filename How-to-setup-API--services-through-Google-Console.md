@@ -8,7 +8,7 @@ And look into the Seccond colum and select google maps JavaScript
 ![](http://appworks.nl/wp-content/uploads/2016/03/google-api-console.jpg)
 
 than go to Dashboard Tab and prest on google maps JavaScript API Enable.
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&cad=rja&uact=8&ved=0ahUKEwjnttyC4IvPAhWFbhQKHSXlBvgQjRwIBw&url=http%3A%2F%2Fwww.alphasoftware.com%2Fdocumentation%2Fpages%2FGuides%2FWeb%2520Components%2FUX%2520Components%2FUX%2520Controls%2FData%2520Controls%2FMap%2FGetting%2520a%2520Google%2520Maps%2520Javascript%2520API%2520Key.xml&psig=AFQjCNExfuCTWukfzEIfMDmCqvU_oe5Ung&ust=1473835707677180)
+![](http://docs.aws.amazon.com/mobile-hub/latest/developerguide/images/google_enable_api.png)
 
 Than go to credentials Tab and select Create credentials ----> API Key.
 ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiV7YuI4YvPAhVHlxQKHWHPCfYQjRwIBw&url=https%3A%2F%2Fcloud.google.com%2Fspeech%2Fdocs%2Fcommon%2Fauth&psig=AFQjCNFM756psvDAbKXnXHZ-P800GhOe6w&ust=1473835971606974)
