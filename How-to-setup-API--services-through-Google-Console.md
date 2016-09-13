@@ -5,19 +5,22 @@ first go to [API Console](https://console.developers.google.com)
 
 
 And look into the Seccond colum and select google maps JavaScript 
+
 ![](http://appworks.nl/wp-content/uploads/2016/03/google-api-console.jpg)
 
 than go to Dashboard Tab and prest on google maps JavaScript API Enable.
+
 ![](http://docs.aws.amazon.com/mobile-hub/latest/developerguide/images/google_enable_api.png)
 
 Than go to credentials Tab and select Create credentials ----> API Key.
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiV7YuI4YvPAhVHlxQKHWHPCfYQjRwIBw&url=https%3A%2F%2Fcloud.google.com%2Fspeech%2Fdocs%2Fcommon%2Fauth&psig=AFQjCNFM756psvDAbKXnXHZ-P800GhOe6w&ust=1473835971606974)
+
+![](http://www.daimto.com/wp-content/uploads/2015/08/CreateAPIKey.png)
 
 
 When the API Key hs been Created.
 Copy the Key and press the button close.
 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjb54De4YvPAhWDxxQKHZ16BesQjRwIBw&url=https%3A%2F%2Fguides.codepath.com%2Fandroid%2Fgoogle-maps-fragment-guide&psig=AFQjCNEaQ8PgdzMlwUmhnbTUmVv34PczuA&ust=1473836153529466)
+![](https://1.bp.blogspot.com/-adP4dNGRpKk/V3lTxu2f-GI/AAAAAAAAEE8/pkHfCKdsvQg0Wr19V_XQcFEo3r7NzGzDACLcB/s1600/apikey.png)
 
 
 alright after we have setup the API services we need to edit some configs.
