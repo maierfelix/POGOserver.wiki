@@ -49,6 +49,22 @@ example
   loadScriptDefered("http://maps.google.com/maps/api/js?key=Place here Youré Api Key" + CFG.GMAPS.API_KEY);
 
 
+WHen evreything has been edited and been saved.
+
+go to Youré internet Browser and go to localhost or 127.0.0.1
+
+![](https://cdn.discordapp.com/attachments/216235545393627136/224472383208030210/unknown.png)
+
+Login with root and leave youré password empty click login.
+
+![](https://images-2.discordapp.net/.eJwFwQEKwyAMAMC_-ABjjdHZ34g6K7SNaAaFsb_v7qs-81S7OkTG2gFKX5ln0Ut4plZ1Y25nTaMvnfmCJJLycdVbFtjNWyRyhBG9DRt6sNZFNBiNC_QyhoKHd39q0eNu6vcHvrYh1w.d5EmSAetGKkh_vj3lnqgHqhVwYQ.png)
+
+
+and evreything should work fine.
+
+![]( https://cdn.discordapp.com/attachments/216235545393627136/224945047299293186/3.png)
+
+![](https://images-1.discordapp.net/.eJwFwdENhSAMAMBdGIBqaSG4DUGCJmoJ7fsy7v7uXvebl9vcYTZ0A9hPrTJ3ryaz9Oa7SL9aGaf6KjcUs1KPuz2mgGvEwEwccoiY1hABkTLxQimFzJEWQkA_nu6-PzcUH_w.610r0BKjiEUYRAM0WAciwN8o8F4.png)
 
 
 
