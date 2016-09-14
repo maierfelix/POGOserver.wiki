@@ -85,7 +85,7 @@ Again like `install-windows.bat` you will need to run `run-windows.bat` using co
 
 You're server should be up and running then.
 
-Next you will need to [How to setup API services through Google Console] (https://github.com/maierfelix/POGOserver/wiki/How-to-setup-API--services-through-Google-Console)
+Next you will need to [setup API services through Google Console] (https://github.com/maierfelix/POGOserver/wiki/How-to-setup-API--services-through-Google-Console)
 
 For Windows you will need to copy API files into XAMMP HTDocs folder and you will be able to called it `http://localhost/APIdirectory` from your browser.
 
