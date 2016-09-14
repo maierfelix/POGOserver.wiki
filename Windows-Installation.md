@@ -74,7 +74,7 @@ Hold `Shift` and right click into the folder. Then Click `Open command window he
 
 Type `install-windows.bat` if you type in `inst` and press the tab key on your keyboard it automatically fills the rest in then wait for it to finish and succeed. 
 
-Current repository do not have `run-windows.bat` so you will need to create one. Simply using Note++ you need to create a new file and wrote this 
+Current repository do not have `run-windows.bat` so you will need to create one. Simply using Notepad++ you need to create a new file and wrote this 
 ````js
   npm run boot
   pause
