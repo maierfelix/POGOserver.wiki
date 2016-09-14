@@ -38,6 +38,6 @@ Next you will need to [setup API services through Google Console] (https://githu
 
 In this tutorial you will need to copy API files into XAMMP HTDocs folder and you will be able to called it `http://localhost/APIdirectory` from your browser.
 
-for login please used default user id `root` and password `blank`
+To login please used default user id `root` and password `blank`
 After login if you done everything correctly you should be able to see the map. 
 Double click the map and you should be able to add pokestop, gym, and spawn point.
