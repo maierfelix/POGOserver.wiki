@@ -65,6 +65,6 @@ When everything has been edited, go to You're internet Browser and go to localho
 
 ![](https://cdn.discordapp.com/attachments/216235545393627136/224472383208030210/unknown.png)
 
-Login with root and leave You're password empty and click login.
+Login with root and leave your password empty and click login.
 
 ![](https://images-2.discordapp.net/.eJwFwQEKwyAMAMC_-ABjjdHZ34g6K7SNaAaFsb_v7qs-81S7OkTG2gFKX5ln0Ut4plZ1Y25nTaMvnfmCJJLycdVbFtjNWyRyhBG9DRt6sNZFNBiNC_QyhoKHd39q0eNu6vcHvrYh1w.d5EmSAetGKkh_vj3lnqgHqhVwYQ.png)
