@@ -9,24 +9,24 @@ The Item Number are like this "1" and the amount come with :5
  
 ###Here are some Item Numbers:
  
-1 = pokeball  
-2 = greatball  
-3 = ultraball  
+1 = Pokeball  
+2 = Greatball  
+3 = Ultraball  
 4 = Masterball
  
-701 = razzbarry
+701 = Razzbarry
  
 301 = LuckyEgg  
 401 = Incense  
-501 = troy disk  
+501 = Troy Disk  
  
 901 = Incubtor unlimited  
 902 = Incubator Basic  
  
-####an example for 50 pokeballs :  "1":50  
+####an example for 50 Pokeballs :  "1":50  
   
 
 To Add Items as Reward from Pokestops go to your Pokestops Table,  
 go to the reward collum and add Items like this
  
-####{"1":5,"701":2} for 5 pokeballs and 2 razzbarrys.
+####{"1":5,"701":2} for 5 Pokeballs and 2 Razzbarrys.
