@@ -12,7 +12,7 @@
 ###Install:
 
 Extract the VM image,  
-Intall Oracle VM,  
+Install Oracle VM,  
 create a new machine and select the downloaded image as your harddrive,  
 start the new machine and youre done.  
    
